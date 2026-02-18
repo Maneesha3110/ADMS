@@ -1,0 +1,11 @@
+<h2>Update Pet</h2>
+
+<form method="POST" action="/update_pet/{{ pet.id }}">
+Name: <input type="text" name="name" value="{{ pet.name }}"><br>
+Type: <input type="text" name="type" value="{{ pet.type }}"><br>
+Food: <input type="text" name="food" value="{{ pet.food }}"><br>
+Age: <input type="number" name="age" value="{{ pet.age }}"><br>
+Weight: <input type="number" step="0.01" name="weight" value="{{ pet.weight }}"><br>
+
+<button type="submit">Update Pet</button>
+</form>
